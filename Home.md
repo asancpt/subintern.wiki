@@ -9,3 +9,5 @@
 - 2017-08-08 화 - 오전: 임상시험 참관; 오후: 컨퍼런스 참석
 - 2017-08-09 수 - 오전: 임상시험 참관, 한성필- 'WebEx 사용법 강의' ; 오후: 임형석 교수님 강의, 조하혜- WebEx 발표 '면역항암제', 간담회 (회식)
 - 2017-08-09 목 - 학교 일정 
+
+https://meetings.webex.com/collabs/#/meetings/detail?uuid=M8BRXOY3SM5RMDK34DCQU7231G-A1W3&ucs=email
