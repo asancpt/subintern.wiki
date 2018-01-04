@@ -16,6 +16,10 @@ choco install r.project
 터미널을 엽니다.
 
 ```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+```
 brew tap homebrew/science
 brew install Caskroom/cask/xquartz
 brew install r
