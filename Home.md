@@ -1,5 +1,27 @@
 서브인턴 여러분 환영합니다.
 
+## R 설치하기
+
+### Windows
+
+cmd.exe 창을 띄웁니다.
+
+```
+@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+choco install r.project
+```
+
+## Mac
+
+터미널을 엽니다.
+
+```
+brew tap homebrew/science
+brew install Caskroom/cask/xquartz
+brew install r
+```
+
+
 
 
 2017 서브인턴 일정을 기록합니다.
